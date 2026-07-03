@@ -1,0 +1,50 @@
+{
+  "architecture": [
+    {
+      "id": "Non-Verbal Emotion Recognition",
+      "type": "ConceptName",
+      "description": "The study of recognizing emotions from non-verbal cues such as facial expressions, gestures, physiological signals, and vocalizations."
+    },
+    {
+      "id": "Mamba-based Audio Foundation Models",
+      "type": "ConceptName",
+      "description": "A type of audio foundation model that uses state-space modeling to capture intrinsic emotional structures."
+    },
+    {
+      "id": "Attention-based Audio Foundation Models",
+      "type": "ConceptName",
+      "description": "A type of audio foundation model that uses attention mechanisms to dynamically assign weights to input features."
+    }
+  ],
+  "bottlenecks": [
+    {
+      "id": "Non-Verbal Emotion Recognition",
+      "type": "ConceptName",
+      "description": "The study of recognizing emotions from non-verbal cues such as facial expressions, gestures, physiological signals, and vocalizations.",
+      "bottleneck": true
+    },
+    {
+      "id": "Mamba-based Audio Foundation Models",
+      "type": "ConceptName",
+      "description": "A type of audio foundation model that uses state-space modeling to capture intrinsic emotional structures.",
+      "bottleneck": false
+    },
+    {
+      "id": "Attention-based Audio Foundation Models",
+      "type": "ConceptName",
+      "description": "A type of audio foundation model that uses attention mechanisms to dynamically assign weights to input features.",
+      "bottleneck": false
+    }
+  ],
+  "deployment_steps": [
+    {
+      "step": "Step 1: Implement Non-Verbal Emotion Recognition using the proposed architecture."
+    },
+    {
+      "step": "Step 2: Integrate Mamba-based Audio Foundation Models into the system for capturing intrinsic emotional structures."
+    },
+    {
+      "step": "Step 3: Compare the performance of Attention-based Audio Foundation Models with Mamba-based Audio Foundation Models in the context of NVER."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "thesis": "The study of recognizing emotions from non-verbal cues such as facial expressions, gestures, physiological signals, and vocalizations can be effectively enhanced using Mamba-based Audio Foundation Models and Attention-based Audio Foundation Models.",
+  "key_nodes": [
+    {
+      "id": "Non-Verbal Emotion Recognition",
+      "type": "ConceptName",
+      "description": "The study of recognizing emotions from non-verbal cues such as facial expressions, gestures, physiological signals, and vocalizations."
+    },
+    {
+      "id": "Mamba-based Audio Foundation Models",
+      "type": "ConceptName",
+      "description": "A type of audio foundation model that uses state-space modeling to capture intrinsic emotional structures."
+    },
+    {
+      "id": "Attention-based Audio Foundation Models",
+      "type": "ConceptName",
+      "description": "A type of audio foundation model that uses attention mechanisms to dynamically assign weights to input features."
+    }
+  ],
+  "threat_model": [
+    {
+      "source": "Non-Verbal Emotion Recognition",
+      "target": "Mamba-based Audio Foundation Models",
+      "relationship": "explored for NVER"
+    },
+    {
+      "source": "Non-Verbal Emotion Recognition",
+      "target": "Attention-based Audio Foundation Models",
+      "relationship": "compared to MAFMs in NVER"
+    }
+  ]
+}

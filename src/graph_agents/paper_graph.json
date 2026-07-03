@@ -1,0 +1,71 @@
+{
+    "nodes": [
+        {
+            "id": "Deep Learning",
+            "type": "Methodology",
+            "description": "A type of machine learning that uses neural networks to analyze data."
+        },
+        {
+            "id": "Machine Learning",
+            "type": "Methodology",
+            "description": "A field of study that gives computers the ability to learn without being explicitly programmed."
+        },
+        {
+            "id": "Reinforcement Learning",
+            "type": "Methodology",
+            "description": "A type of machine learning where an agent learns by interacting with an environment and receiving rewards or penalties."
+        },
+        {
+            "id": "Adversarial Examples",
+            "type": "Threat",
+            "description": "Input data that is designed to mislead a machine learning model, often used in adversarial attacks."
+        },
+        {
+            "id": "Perturbation",
+            "type": "Threat",
+            "description": "A small change made to an input data point to create an adversarial example."
+        },
+        {
+            "id": "Black-Box Attack",
+            "type": "Attack",
+            "description": "An attack where the attacker has limited knowledge of the model and can only query it on inputs."
+        },
+        {
+            "id": "White-Box Attack",
+            "type": "Attack",
+            "description": "An attack where the attacker knows everything about the target model, including its weights and parameters."
+        },
+        {
+            "id": "Transferability",
+            "type": "Threat",
+            "description": "The ability of an adversarial example to work on a different model or dataset."
+        }
+    ],
+    "edges": [
+        {
+            "source": "Deep Learning",
+            "target": "Adversarial Examples",
+            "relationship": "can be used to create"
+        },
+        {
+            "source": "Machine Learning",
+            "target": "Perturbation",
+            "relationship": "is often used in"
+        },
+        {
+            "source": "Reinforcement Learning",
+            "target": "Black-Box Attack",
+            "relationship": "may be used in conjunction with"
+        },
+        {
+            "source": "Adversarial Examples",
+            "target": "White-Box Attack",
+            "relationship": "can be used to create"
+        },
+        {
+            "source": "Perturbation",
+            "target": "Transferability",
+            "relationship": "can affect"
+        }
+    ]
+}
